@@ -9,4 +9,7 @@ export class DogService {
   public introduce(): string {
     return 'My name is Rex';
   }
+  public modifyDetail(): string {
+    return 'Succesfully modified!';
+  }
 }
